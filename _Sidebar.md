@@ -11,5 +11,5 @@
 
 ## Technical details
 
-- Framework and platform
+- [Framework and platform](https://github.com/Arnab-Developer/MedicalSystem/wiki/Framework-and-platform)
 - CI CD
