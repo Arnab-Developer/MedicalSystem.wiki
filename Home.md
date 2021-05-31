@@ -2,9 +2,10 @@ Medical system is a small application build with ASP.NET 5 and EF to document me
 
 There are three microservices created with gRPC.
 
-Doctor service
-Patient service
-Consultation service
+- Doctor service
+- Patient service
+- Consultation service
+
 There is a gateway through which client application can communicate with the three microservices.
 
 [gateway link]
