@@ -1,0 +1,1 @@
+Unit test project has been added for most of the components in this application. xUnit, Moq and EF in-memory provider has been used for unit tests.
