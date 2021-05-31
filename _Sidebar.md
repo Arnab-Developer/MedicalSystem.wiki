@@ -7,3 +7,4 @@
   - [Consultation service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Consultation-service)
 - [Gateway](https://github.com/Arnab-Developer/MedicalSystem/wiki/Gateway)
 - [Frontend](https://github.com/Arnab-Developer/MedicalSystem/wiki/Frontend)
+- [Jobs](https://github.com/Arnab-Developer/MedicalSystem/wiki/Jobs)
