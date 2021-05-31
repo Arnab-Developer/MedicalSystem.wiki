@@ -5,5 +5,5 @@
   - [Doctor service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Doctor-service)
   - [Patient service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Patient-service)
   - [Consultation service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Consultation-service)
-- Gateway
+- [Gateway](https://github.com/Arnab-Developer/MedicalSystem/wiki/Gateway)
 - Frontend
