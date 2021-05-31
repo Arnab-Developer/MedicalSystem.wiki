@@ -1,4 +1,4 @@
-# Medical system
+## Application structure
 
 - [Home](https://github.com/Arnab-Developer/MedicalSystem/wiki)
 - [Microservices](https://github.com/Arnab-Developer/MedicalSystem/wiki/Microservices)
