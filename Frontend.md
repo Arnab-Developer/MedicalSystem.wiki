@@ -1,0 +1,1 @@
+This is a client application created with ASP.NET MVC which works like a frontend.
