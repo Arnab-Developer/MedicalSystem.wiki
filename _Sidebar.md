@@ -8,3 +8,8 @@
 - [Gateway](https://github.com/Arnab-Developer/MedicalSystem/wiki/Gateway)
 - [Frontend](https://github.com/Arnab-Developer/MedicalSystem/wiki/Frontend)
 - [Jobs](https://github.com/Arnab-Developer/MedicalSystem/wiki/Jobs)
+
+## Technical details
+
+- Framework and platform
+- CI CD
