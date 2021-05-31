@@ -1,1 +1,0 @@
-Medical system, Copyright (c) 2021 Arnab Roy Chowdhury
