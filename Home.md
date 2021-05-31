@@ -8,10 +8,6 @@ There are three microservices created with gRPC.
 
 There is a gateway through which client application can communicate with the three microservices.
 
-[gateway link]
-
 One client application is there created with ASP.NET MVC which works like a frontend.
-
-[web mvc link]
 
 Two background jobs has been created with Azure function to sync the database between doctor, patient and consultation. This will be replaced with event bus in the future.
