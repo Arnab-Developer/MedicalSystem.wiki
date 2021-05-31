@@ -12,5 +12,5 @@
 ## Technical details
 
 - [Framework and platform](https://github.com/Arnab-Developer/MedicalSystem/wiki/Framework-and-platform)
-- [Unit tests](https://github.com/Arnab-Developer/MedicalSystem/wiki/Unit-test)
+- [Unit tests](https://github.com/Arnab-Developer/MedicalSystem/wiki/Unit-tests)
 - CI CD
