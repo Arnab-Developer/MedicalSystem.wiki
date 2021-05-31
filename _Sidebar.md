@@ -6,4 +6,4 @@
   - [Patient service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Patient-service)
   - [Consultation service](https://github.com/Arnab-Developer/MedicalSystem/wiki/Consultation-service)
 - [Gateway](https://github.com/Arnab-Developer/MedicalSystem/wiki/Gateway)
-- Frontend
+- [Frontend](https://github.com/Arnab-Developer/MedicalSystem/wiki/Frontend)
