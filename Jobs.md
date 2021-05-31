@@ -1,0 +1,1 @@
+Two background jobs has been created with Azure function to sync the database between doctor, patient and consultation. This will be replaced with event bus in the future.
