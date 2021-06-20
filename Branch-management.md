@@ -1,5 +1,5 @@
-Below workflow should be maintained for developing new features or bug fixes (
-if it is not very small one).
+Below workflow should be maintained for developing new features or bug fixes
+(if it is not very small one).
 
 - Create a new issue
 - Create a new branch from `main`
