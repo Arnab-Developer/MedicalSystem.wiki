@@ -14,3 +14,4 @@
 - [Framework and platform](https://github.com/Arnab-Developer/MedicalSystem/wiki/Framework-and-platform)
 - [Unit tests](https://github.com/Arnab-Developer/MedicalSystem/wiki/Unit-tests)
 - [CI CD](https://github.com/Arnab-Developer/MedicalSystem/wiki/CI-CD)
+- [Branch management](https://github.com/Arnab-Developer/MedicalSystem/wiki/Branch-management)
