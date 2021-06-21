@@ -5,7 +5,7 @@ Below workflow should be maintained for developing new features or bug fixes
 - Create a new branch from `main`
 - Work on the issue
 - When it is done, then open a pull request to main
-- Review the code and merge into `main`
+- Review the code and squash-merge into `main`
 - Close the issue
 
 For community contributors please read the contributing doc 
